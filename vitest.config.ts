@@ -2,7 +2,7 @@ import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
   test: {
-    include: ['source/**/*.test.ts'],
+    include: ['source/**/*.test.ts', 'scripts/**/*.test.js'],
     environment: 'node',
     globals: true,
     setupFiles: ['./vitest.setup.ts'],
